@@ -1,0 +1,139 @@
+/* =========================================
+   TRAVEL & TOURS
+   DESIGN TOKENS
+========================================= */
+
+:root {
+
+    /* Colors */
+
+    --color-primary: #0f766e;
+
+    --color-primary-dark: #115e59;
+
+    --color-primary-light: #ccfbf1;
+
+    --color-secondary: #f59e0b;
+
+    --color-secondary-light: #fef3c7;
+
+    --color-dark: #0f172a;
+
+    --color-dark-soft: #1e293b;
+
+    --color-text: #475569;
+
+    --color-text-light: #64748b;
+
+    --color-white: #ffffff;
+
+    --color-light: #f8fafc;
+
+    --color-border: #e2e8f0;
+
+    --color-success: #16a34a;
+
+    --color-error: #dc2626;
+
+
+    /* Typography */
+
+    --font-primary: "Inter", sans-serif;
+
+    --font-heading: "Playfair Display", serif;
+
+
+    --font-size-xs: 0.75rem;
+
+    --font-size-sm: 0.875rem;
+
+    --font-size-md: 1rem;
+
+    --font-size-lg: 1.125rem;
+
+    --font-size-xl: 1.5rem;
+
+    --font-size-2xl: 2rem;
+
+    --font-size-3xl: 3rem;
+
+    --font-size-4xl: 4.5rem;
+
+
+    /* Spacing */
+
+    --space-xs: 0.5rem;
+
+    --space-sm: 0.75rem;
+
+    --space-md: 1rem;
+
+    --space-lg: 1.5rem;
+
+    --space-xl: 2rem;
+
+    --space-2xl: 3rem;
+
+    --space-3xl: 5rem;
+
+    --space-4xl: 7rem;
+
+
+    /* Border Radius */
+
+    --radius-sm: 8px;
+
+    --radius-md: 16px;
+
+    --radius-lg: 24px;
+
+    --radius-xl: 32px;
+
+    --radius-pill: 999px;
+
+
+    /* Shadows */
+
+    --shadow-sm:
+        0 4px 12px
+        rgba(15, 23, 42, 0.06);
+
+    --shadow-md:
+        0 10px 30px
+        rgba(15, 23, 42, 0.10);
+
+    --shadow-lg:
+        0 20px 50px
+        rgba(15, 23, 42, 0.15);
+
+
+    /* Layout */
+
+    --container-width: 1200px;
+
+    --navbar-height: 80px;
+
+    --container-padding: 1rem;
+
+
+    /* Effects */
+
+    --hero-overlay:
+        rgba(15, 23, 42, 0.75);
+
+    --glass-background:
+        rgba(255, 255, 255, 0.08);
+
+    --glass-border:
+        rgba(255, 255, 255, 0.2);
+
+
+    /* Transitions */
+
+    --transition-fast: 0.2s ease;
+
+    --transition-normal: 0.3s ease;
+
+    --transition-slow: 0.5s ease;
+
+}
